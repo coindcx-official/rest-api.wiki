@@ -1,1 +1,1 @@
-Welcome to the rest-api wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the rest-api wiki!
